@@ -1,0 +1,9 @@
+.env
+node_modules/
+logs/
+
+private_key_input.txt
+output_key.json
+reward-distribution.md
+scripts/convert-key-to-base64.js
+scripts/convert-key.js
